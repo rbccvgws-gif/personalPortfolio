@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- figma:head-start -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>John Dohn — Frontend Developer</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    <!-- figma:head-end -->
+  </head>
+  <body>
+    <!-- figma:body-start -->
+    <!-- Decorative yellow and orange shapes behind the two panels. -->
+    <svg class="backdrop" aria-hidden="true" viewBox="0 0 1440 980" preserveAspectRatio="none">
+      <path d="M0 0h1440v108L521 444 0 387Z" fill="#ffbc27" />
+      <path d="M856 0h584v616L847 798 366 466Z" fill="#ffa424" />
+      <path d="m0 635 1440-293v233L297 980H0Z" fill="#ffdb50" />
+      <path d="m618 980 822-291v291Z" fill="#ffe272" />
+    </svg>
+
+    <main id="top" class="page">
+      <div class="panel">
+        <!-- Header: change the initials and name here. The links jump to sections below. -->
+        <header class="header">
+          <a class="brand" href="#top"><span class="initials">JD</span> John Dohn</a>
+          <button class="menu-toggle icon-button" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+          <nav id="primary-nav" class="navigation" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <!-- Introduction: edit your photo, name, job title, and short intro here. -->
+        <section class="hero" aria-labelledby="intro-title">
+          <div class="portrait">
+            <div class="portrait-frame">
+              <span class="portrait-fallback" aria-hidden="true">JD</span>
+              <img src="./john-dohn.webp" alt="Sample portrait of John Dohn" width="720" height="720" />
+            </div>
+            <svg class="sparkle" aria-hidden="true" viewBox="0 0 64 64" fill="#ffd34c" stroke="#20201e" stroke-width="1.5" stroke-linejoin="round"><path d="M32 1c2 20 11 29 31 31-20 2-29 11-31 31C30 43 21 34 1 32 21 30 30 21 32 1Z" /></svg>
+          </div>
+          <div class="intro">
+            <p class="eyebrow greeting">Hello, I’m</p>
+            <h1 id="intro-title">John Dohn</h1>
+            <p class="role">Frontend Developer</p>
+            <p class="tagline">I build thoughtful websites and digital experiences that make the web a little more human.</p>
+            <!-- CV button: JavaScript generates a sample text résumé. To use your own PDF, add a link to it instead. -->
+            <div class="actions">
+              <button id="download-cv" class="button button-outline" type="button" hidden>
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4" /></svg> Download CV
+              </button>
+              <a href="#contact" class="button button-dark">Contact info <span aria-hidden="true">↗</span></a>
+            </div>
+            <!-- Social profiles: replace these two placeholder URLs with your own. -->
+            <div class="socials">
+              <a href="https://github.com/example" target="_blank" rel="noreferrer" aria-label="GitHub (sample link)" class="icon-button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2.5m12 5v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.6-1.3 5.6-6A4.6 4.6 0 0 0 18.6 6a4.3 4.3 0 0 0-.1-3.3s-1-.3-3.5 1.3a12 12 0 0 0-6 0C6.5 2.4 5.5 2.7 5.5 2.7A4.3 4.3 0 0 0 5.4 6a4.6 4.6 0 0 0-1.2 3.8c0 4.7 2.9 5.7 5.6 6a3 3 0 0 0-.8 2.3v3.4" /></svg></a>
+              <a href="https://www.linkedin.com/in/example/" target="_blank" rel="noreferrer" aria-label="LinkedIn (sample link)" class="icon-button"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9v10m0-14v.01M10 19V9m0 4a4 4 0 0 1 8 0v6" /></svg></a>
+            </div>
+          </div>
+        </section>
+
+        <div class="hero-bottom">
+          <span class="eyebrow muted">Personal portfolio</span>
+          <a href="#projects" aria-label="Scroll to selected projects"><span class="explore-label">Explore work</span> <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <div class="panel details">
+        <!-- Projects: each article is one card. Replace the title, description, tools, and link. -->
+        <section id="projects" class="section" aria-labelledby="projects-title">
+          <p class="eyebrow muted">01 / Projects</p>
+          <h2 id="projects-title">Selected work</h2>
+          <div class="project-grid">
+            <article class="project project-yellow">
+              <div class="project-top"><span class="eyebrow">01</span><a class="icon-button" href="https://example.com/daylight" target="_blank" rel="noreferrer" aria-label="Visit Daylight (placeholder link)"><span aria-hidden="true">↗</span></a></div>
+              <p class="category">Web application</p>
+              <h3>Daylight</h3>
+              <p class="project-description">A quiet workspace for planning your day and tracking what matters.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li></ul>
+            </article>
+            <article class="project project-green">
+              <div class="project-top"><span class="eyebrow">02</span><a class="icon-button" href="https://example.com/field-notes" target="_blank" rel="noreferrer" aria-label="Visit Field Notes (placeholder link)"><span aria-hidden="true">↗</span></a></div>
+              <p class="category">Editorial website</p>
+              <h3>Field Notes</h3>
+              <p class="project-description">An online journal built for slow reading and beautiful photography.</p>
+              <ul class="tags"><li>Next.js</li><li>CSS</li></ul>
+            </article>
+            <article class="project project-pink">
+              <div class="project-top"><span class="eyebrow">03</span><a class="icon-button" href="https://example.com/forma" target="_blank" rel="noreferrer" aria-label="Visit Forma (placeholder link)"><span aria-hidden="true">↗</span></a></div>
+              <p class="category">Design system</p>
+              <h3>Forma</h3>
+              <p class="project-description">A flexible library of accessible components for small product teams.</p>
+              <ul class="tags"><li>React</li><li>Storybook</li></ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- About Me: replace the paragraph with your own bio. -->
+        <section id="about" class="section split" aria-labelledby="about-title">
+          <div><p class="eyebrow muted">02 / About</p><h2 id="about-title">A bit about me</h2></div>
+          <p class="bio">I’m a frontend developer who enjoys turning ideas into fast, accessible websites. I like working where design meets code, especially when a small detail makes something easier to use.</p>
+        </section>
+
+        <!-- Experience: each list item is a job, school, or volunteer entry. -->
+        <section id="experience" class="section split" aria-labelledby="experience-title">
+          <div><p class="eyebrow muted">03 / Background</p><h2 id="experience-title">Experience</h2></div>
+          <ol class="jobs">
+            <li><p class="eyebrow muted">2024 — Present</p><h3>Frontend Developer · Studio North</h3><p class="job-summary">Building responsive interfaces and reusable components for small teams.</p></li>
+            <li><p class="eyebrow muted">2022 — 2024</p><h3>Web Developer · Independent</h3><p class="job-summary">Designing and developing websites for local businesses and creative projects.</p></li>
+          </ol>
+        </section>
+
+        <!-- Contact: change the email both in the mailto link and in the visible text. -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+          <div><p class="eyebrow muted">04 / Contact</p><h2 id="contact-title">Let’s talk.</h2></div>
+          <a id="contact-email" class="button button-yellow" href="mailto:john.dohn@example.com"><span>john.dohn@example.com</span> <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <!-- Footer: replace the name here. JavaScript fills in the current year. -->
+        <footer class="footer">
+          <p>© <span id="footer-year"></span> John Dohn</p>
+          <a href="#top">Back to top ↑</a>
+        </footer>
+      </div>
+    </main>
+    <!-- figma:body-end -->
+  </body>
+</html>
